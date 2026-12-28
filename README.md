@@ -14,3 +14,11 @@
 - 提交改动：`git add . && git commit -m "说明"`
 - 推送到 GitHub：`git push`
 - 拉取远端更新：`git pull`
+
+## 第二次提交练习
+
+这一节是为了演示「修改 → add → commit → push」的完整流程而新增的。
+
+- 改动文件：`README.md`
+- 提交说明：`docs: add second commit practice section`
+- 可以看到 GitHub 上的提交历史里会多出一条记录，点开能对比两次版本的差异。
